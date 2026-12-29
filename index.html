@@ -3,325 +3,346 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Pedro Vinces · Medicina Intensiva e Inteligência Artificial em Saúde</title>
 <meta name="description" content="Dr. Pedro Vinces, médico intensivista (CRM/RJ 94456-4, RQE 54901). Gestão de UTI, tecnologia e inteligência artificial aplicadas à saúde.">
-<meta property="og:title" content="Dr. Pedro Vinces · Medicina Intensiva e Tecnologia">
+<meta property="og:title" content="Dr. Pedro Vinces · Medicina Intensiva e Inteligência Artificial em Saúde">
 <meta property="og:description" content="Médico intensivista. Cuidado intensivo, em todas as linguagens.">
 <meta property="og:url" content="https://pedrovinces.com.br/">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#0e1b26">
 <link rel="canonical" href="https://pedrovinces.com.br/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fontes/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fontes/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Pedro Vinces","honorificPrefix":"Dr.","jobTitle":"Médico intensivista","url":"https://pedrovinces.com.br/","image":"https://pedrovinces.com.br/assets/pedro.webp","alumniOf":"Universidade Federal Fluminense","sameAs":["https://www.linkedin.com/in/pedrovinces","https://github.com/pedrovinces","https://orcid.org/0009-0008-5759-0853"]}
+{"@context":"https://schema.org","@type":"Person","name":"Pedro Vinces","honorificPrefix":"Dr.","jobTitle":"Médico intensivista","url":"https://pedrovinces.com.br/","image":"https://pedrovinces.com.br/assets/pedro.webp","alumniOf":"Universidade Federal Fluminense","knowsAbout":["Medicina intensiva","Gestão de UTI","Inteligência artificial em saúde"],"sameAs":["https://www.linkedin.com/in/pedrovinces","https://github.com/pedrovinces","https://orcid.org/0009-0008-5759-0853"]}
 </script>
-<!-- page:start -->
-<title>Dr. Pedro Vinces</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@400;600&display=swap">
 <style>
-/* Layout: abertura editorial seguida de um monitor multiparamétrico desenhado direto sobre a página.
-   Grade editorial de duas colunas (rótulo | conteúdo), fios finos no lugar de cartões. */
+/* Fontes servidas pelo próprio site (nenhum pedido a terceiros). */
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500 800; font-display: swap; src: url(assets/fontes/plus-jakarta-sans-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500 800; font-display: swap; src: url(assets/fontes/plus-jakarta-sans-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/fontes/inter-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/fontes/inter-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* Cores tiradas das marcas dos sistemas (CTI Manager e CapacitaHub): o azul-noite do fundo dos ícones,
+   o verde-água e o azul do "C". O coral aparece apenas no traçado do pulso. */
 :root {
-  --bg: #fbfbfa;
-  --ink: #141b20;
-  --muted: #5e6870;
-  --rule: #e4e2e0;
-  --accent: #c63f2f;
-  --ch1: #11875a;             /* canais do monitor: ECG, PA invasiva, pletismografia */
-  --ch2: #cf3b3b;
-  --ch3: #1f7fb8;
-  --f-display: "Sora", "Segoe UI", Arial, sans-serif;
-  --f-body: "Instrument Sans", "Segoe UI", Roboto, sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-  --wrap: 70rem;
+  --noite: #0e1b26;
+  --mar: #0b5468;
+  --agua: #7ee8cf;
+  --azul: #1b8fb8;
+  --coral: #ff7a6b;
+  --bg: #ffffff;
+  --tinta: #0e1b26;
+  --suave: #52626e;
+  --fio: #dde4e8;
+  --cartao: #ffffff;
+  --marca: #0b6f8d;
+  --bloco2: #0e1b26;
+  --f-titulo: "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+  --f-texto: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  --largura: 74rem;
+  color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg: #0b1012; --ink: #e2e8e6; --muted: #8b9795; --rule: #1d282b;
-    --accent: #6fdcaa; --ch1: #5fe0a0; --ch2: #ff6b6b; --ch3: #59cff0;
-    color-scheme: dark;
-  }
+  :root:not([data-theme="light"]) { --bg: #091219; --tinta: #e8eff3; --suave: #9db0bb; --fio: #1d3040; --cartao: #0f1e2a; --marca: #7ee8cf; --bloco2: #13293a; color-scheme: dark; }
 }
-:root[data-theme="dark"] {
-  --bg: #0b1012; --ink: #e2e8e6; --muted: #8b9795; --rule: #1d282b;
-  --accent: #6fdcaa; --ch1: #5fe0a0; --ch2: #ff6b6b; --ch3: #59cff0;
-  color-scheme: dark;
-}
+:root[data-theme="dark"] { --bg: #091219; --tinta: #e8eff3; --suave: #9db0bb; --fio: #1d3040; --cartao: #0f1e2a; --marca: #7ee8cf; --bloco2: #13293a; color-scheme: dark; }
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: var(--bg); color: var(--ink);
-  font-family: var(--f-body); font-size: 1.0625rem; line-height: 1.6;
-  -webkit-font-smoothing: antialiased; overflow-x: hidden;
-}
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--tinta); font: 400 1.0625rem/1.6 var(--f-texto); -webkit-font-smoothing: antialiased; overflow-x: clip; }
 a { color: inherit; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.wrap {
-  max-width: var(--wrap); margin-inline: auto;
-  padding-left: max(24px, env(safe-area-inset-left, 0px));
-  padding-right: max(24px, env(safe-area-inset-right, 0px));
-}
-h1, h2, h3 { font-family: var(--f-display); font-weight: 600; margin: 0; letter-spacing: -0.035em; text-wrap: balance; }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--agua); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--f-titulo); margin: 0; letter-spacing: -0.022em; word-spacing: 0.07em; text-wrap: balance; }
 p { margin: 0; }
+.wrap { max-width: var(--largura); margin-inline: auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.i { width: 1.5rem; height: 1.5rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Cabeçalho */
-.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); border-bottom: 1px solid transparent; transition: border-color .3s; }
-.top.scrolled { border-color: var(--rule); }
-.top .wrap { display: flex; align-items: center; gap: 2rem; padding-block: 1.1rem; }
-.brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; margin-right: auto; font-family: var(--f-display); font-weight: 600; font-size: 0.95rem; letter-spacing: -0.02em; }
-.brand svg { width: 26px; height: 26px; flex: none; }
-.nav { display: flex; gap: 1.75rem; font-size: 0.9rem; }
-.nav a { text-decoration: none; color: var(--muted); transition: color .2s; }
-.nav a:hover { color: var(--ink); }
-.tools { display: flex; align-items: center; gap: 0.25rem; }
-.tool { font: 500 0.78rem/1 var(--f-mono); color: var(--muted); background: none; border: 0; padding: 0.45rem 0.5rem; cursor: pointer; transition: color .2s; }
-.tool:hover { color: var(--ink); }
-.tool svg { display: block; }
-@media (max-width: 760px) { .nav { display: none; } }
+.topo { position: sticky; top: 0; z-index: 20; background: var(--noite); color: #fff; padding-top: env(safe-area-inset-top, 0px); border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.topo .wrap { display: flex; align-items: center; gap: 1.5rem; height: 64px; }
+.marca { display: flex; align-items: center; gap: 0.65rem; margin-right: auto; text-decoration: none; font: 700 1rem/1 var(--f-titulo); letter-spacing: -0.01em; word-spacing: 0.08em; }
+.marca svg { width: 32px; height: 32px; flex: none; }
+.topo nav { display: flex; gap: 1.6rem; font-size: 0.94rem; }
+.topo nav a { text-decoration: none; color: #b9c8d1; padding-block: 0.6rem; transition: color .2s; }
+.topo nav a:hover { color: #fff; }
+.idioma { font: 600 0.82rem/1 var(--f-texto); color: #fff; background: none; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px; padding: 0.5rem 0.75rem; min-height: 34px; cursor: pointer; transition: border-color .2s, background .2s; }
+.idioma:hover { border-color: var(--agua); background: rgba(126, 232, 207, 0.1); }
+@media (max-width: 560px) { .topo .wrap { gap: 0.9rem; } .marca span { display: none; } .topo nav { gap: 1rem; font-size: 0.9rem; } }
 
-/* Abertura */
-.hero { padding-block: clamp(3rem, 8vw, 6.5rem) clamp(2rem, 4vw, 3rem); }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; align-items: end; }
-.kicker { font-size: 0.9rem; color: var(--muted); display: flex; align-items: center; gap: 0.6rem; }
-.kicker::before { content: ""; width: 1.6rem; height: 1px; background: var(--accent); flex: none; }
-.hero h1 { font-size: clamp(2.8rem, 1.6rem + 5.2vw, 6rem); line-height: 0.98; margin-top: 1.4rem; }
-.hero h1 .dr { font-weight: 400; color: var(--muted); }
-.lede { margin-top: 1.4rem; font-size: clamp(1.1rem, 1rem + 0.45vw, 1.35rem); line-height: 1.45; max-width: 30rem; }
-.go { display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap; }
-.arrow-link { display: inline-flex; align-items: center; gap: 0.5rem; text-decoration: none; font-weight: 500; padding-bottom: 0.25rem; border-bottom: 1px solid var(--ink); transition: gap .3s cubic-bezier(.2,.8,.2,1), color .2s, border-color .2s; }
-.arrow-link:hover { gap: 0.8rem; color: var(--accent); border-color: var(--accent); }
-.arrow-link svg { width: 0.95rem; height: 0.95rem; }
+/* Abertura: o pulso sai do retrato e atravessa a rede */
+.abre { position: relative; isolation: isolate; overflow: hidden; color: #fff; background: radial-gradient(52rem 34rem at 76% 42%, #143a50 0%, rgba(20, 58, 80, 0) 68%), var(--noite); }
+#rede { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.abre-grade { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); align-items: center; gap: 2rem; min-height: min(76vh, 700px); padding-block: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.5rem); }
+.antes { font-size: 0.98rem; font-weight: 500; color: var(--agua); }
+.abre h1 { font-size: clamp(2.6rem, 1.5rem + 4vw, 4rem); font-weight: 700; line-height: 1.04; margin-top: 0.9rem; }
+.frase { margin-top: 1.1rem; font: 600 clamp(1.25rem, 1.05rem + 0.9vw, 1.7rem)/1.25 var(--f-titulo); letter-spacing: -0.015em; word-spacing: 0.06em; }
+.apoio { margin-top: 1rem; max-width: 33rem; color: #b9c8d1; }
+.botoes { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+.botao { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 48px; padding: 0.7rem 1.35rem; border-radius: 999px; border: 1px solid transparent; text-decoration: none; font: 600 1rem/1.2 var(--f-texto); transition: transform .25s cubic-bezier(.2, .8, .2, 1), background .2s, border-color .2s, color .2s; }
+.botao .i { width: 1.1rem; height: 1.1rem; stroke-width: 2; }
+.botao:hover { transform: translateY(-2px); }
+.botao.cheio { background: var(--agua); color: var(--noite); }
+.botao.cheio:hover { background: #a3f1df; }
+.botao.vazado { border-color: rgba(255, 255, 255, 0.35); color: #fff; }
+.botao.vazado:hover { border-color: #fff; }
+.retrato { margin: 0; justify-self: center; position: relative; width: clamp(11rem, 24vw, 19rem); aspect-ratio: 1; --b: 0; }
+.retrato img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px var(--noite), 0 0 0 6px var(--agua), 0 30px 60px -20px rgba(0, 0, 0, 0.6); }
+.retrato::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--agua); opacity: calc(var(--b) * 0.7); transform: scale(calc(1.02 + (1 - var(--b)) * 0.16)); pointer-events: none; }
+#pulso { display: block; width: 100%; height: 64px; }
+.fichas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding-block: 0.4rem 1.9rem; }
+.fichas div { padding: 0.35rem 1.25rem; border-left: 1px solid rgba(255, 255, 255, 0.14); }
+.fichas div:first-child { padding-left: 0; border-left: 0; }
+.fichas dt { font-size: 0.85rem; color: #9fb4bf; }
+.fichas dd { margin: 0.15rem 0 0; font: 600 1.05rem/1.3 var(--f-titulo); font-variant-numeric: tabular-nums; word-spacing: 0.08em; }
+@media (max-width: 860px) {
+  .abre { background: radial-gradient(30rem 24rem at 50% 9.5rem, #143a50 0%, rgba(20, 58, 80, 0) 70%), var(--noite); }
+  .abre-grade { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 1.6rem; text-align: center; padding-top: 2.4rem; }
+  .retrato { order: -1; width: 10.5rem; }
+  .apoio { margin-inline: auto; }
+  .botoes { justify-content: center; }
+  .fichas { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
+  .fichas div:nth-child(3) { padding-left: 0; border-left: 0; }
+}
+@media (max-width: 420px) { .botao { width: 100%; } }
 
-.portrait { margin: 0; width: clamp(8rem, 14vw, 12.5rem); opacity: 0.88; }
-.portrait img {
-  display: block; width: 100%; height: auto;
-  -webkit-mask-image: radial-gradient(ellipse 62% 72% at 50% 34%, #000 58%, transparent 100%);
-  mask-image: radial-gradient(ellipse 62% 72% at 50% 34%, #000 58%, transparent 100%);
-}
-@media (max-width: 760px) {
-  .hero-grid { grid-template-columns: 1fr; gap: 0; }
-  .portrait { order: -1; width: 6rem; margin-bottom: 1.25rem; }
-}
-
-/* Monitor multiparamétrico, sobre o fundo da página */
-.monitor { border-block: 1px solid var(--rule); }
-.monitor .mon-in {
-  display: grid; grid-template-columns: minmax(0, 1fr) 15rem; height: clamp(210px, 20vw, 270px);
-  padding-right: max(24px, calc((100vw - var(--wrap)) / 2 + 24px));
-}
-.waves { position: relative; min-width: 0; }
-.waves canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.waves .ch { position: absolute; left: max(24px, calc((100vw - var(--wrap)) / 2 + 24px)); font: 500 0.66rem/1 var(--f-mono); letter-spacing: 0.08em; }
-.waves .ch:nth-of-type(1) { top: 0.6rem; }
-.waves .ch:nth-of-type(2) { top: calc(33.33% + 0.6rem); }
-.waves .ch:nth-of-type(3) { top: calc(66.66% + 0.6rem); }
-.c1 { color: var(--ch1); } .c2 { color: var(--ch2); } .c3 { color: var(--ch3); }
-.nums { display: grid; grid-template-rows: repeat(3, 1fr); border-left: 1px solid var(--rule); }
-.nums .n { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; padding: 0.6rem 0 0.6rem 1.1rem; min-width: 0; }
-.nums .n + .n { border-top: 1px solid var(--rule); }
-.nums span { font: 500 0.68rem/1 var(--f-mono); letter-spacing: 0.08em; align-self: flex-start; }
-.nums b { font: 500 clamp(1.5rem, 1rem + 1.6vw, 2.3rem)/1 var(--f-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
-.nums b small { font-size: 0.5em; margin-left: 0.3em; opacity: 0.8; }
-@media (max-width: 760px) {
-  .monitor .mon-in { grid-template-columns: 1fr; height: auto; padding-right: 0; }
-  .waves { height: 180px; order: 2; }
-  .nums { grid-template-rows: none; grid-template-columns: repeat(3, minmax(0, 1fr)); border-left: 0; border-bottom: 1px solid var(--rule); }
-  .nums .n { flex-direction: column; gap: 0.35rem; padding: 0.7rem 0 0.7rem 24px; }
-  .nums .n + .n { border-left: 1px solid var(--rule); border-top: 0; padding-left: 0.9rem; }
-  .nums b { font-size: 1.35rem; }
-}
-
-/* Registros */
-.regs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; border-bottom: 1px solid var(--rule); }
-.regs div { padding: 1.1rem 1rem 1.2rem 0; min-width: 0; }
-.regs div + div { padding-left: 1.25rem; border-left: 1px solid var(--rule); }
-.regs dt { font-size: 0.75rem; color: var(--muted); }
-.regs dd { margin: 0.25rem 0 0; font: 500 1rem/1.3 var(--f-mono); font-variant-numeric: tabular-nums; }
-@media (max-width: 760px) {
-  .regs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .regs div:nth-child(3) { padding-left: 0; border-left: 0; }
-  .regs div:nth-child(n+3) { border-top: 1px solid var(--rule); }
-}
-
-/* Seções editoriais: rótulo à esquerda, conteúdo à direita */
+/* Seções */
 .sec { padding-block: clamp(4rem, 9vw, 7rem) 0; }
-.sec .wrap { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 2rem; }
-.label { font-size: 0.85rem; color: var(--muted); padding-top: 0.35rem; }
-.label::before { content: ""; display: inline-block; width: 6px; height: 6px; background: var(--accent); margin-right: 0.6rem; vertical-align: 0.12em; }
-.sec h2 { font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.6rem); line-height: 1.08; max-width: 34rem; }
-@media (max-width: 760px) { .sec .wrap { grid-template-columns: 1fr; gap: 1rem; } }
+.rotulo { display: flex; align-items: center; gap: 0.55rem; font-size: 0.95rem; font-weight: 600; color: var(--marca); }
+.rotulo::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
+.sec h2 { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem); font-weight: 700; line-height: 1.08; margin-top: 0.8rem; max-width: 38rem; }
+.intro { margin-top: 1rem; max-width: 40rem; color: var(--suave); font-size: 1.1rem; }
 
-.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem; }
-@media (max-width: 760px) { .cols { grid-template-columns: 1fr; gap: 2rem; } }
-.col h3 { font-family: var(--f-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-bottom: 0.8rem; border-bottom: 1px solid var(--ink); }
-.item { padding-block: 1rem; border-bottom: 1px solid var(--rule); display: grid; gap: 0.1rem; }
-.item b { font-family: var(--f-display); font-weight: 600; font-size: 1.1rem; letter-spacing: -0.02em; }
-.item span { color: var(--muted); font-size: 0.95rem; }
+/* Atuação: dois campos de cor */
+.frentes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 2.5rem; }
+.frente { border-radius: 24px; padding: clamp(1.5rem, 3vw, 2.4rem); color: #fff; background: var(--mar); display: flex; flex-direction: column; }
+.frente + .frente { background: var(--bloco2); }
+.frente .selo { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: rgba(255, 255, 255, 0.12); color: var(--agua); }
+.frente .selo .i { width: 1.7rem; height: 1.7rem; }
+.frente h3 { font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.8rem); font-weight: 700; margin-top: 1.2rem; }
+.frente ul { list-style: none; margin: 1.4rem 0 0; padding: 0; }
+.frente li { display: grid; gap: 0.1rem; padding-block: 0.95rem; border-top: 1px solid rgba(255, 255, 255, 0.16); }
+.frente li b { font: 600 1.1rem/1.3 var(--f-titulo); letter-spacing: -0.005em; word-spacing: 0.08em; }
+.frente li span { color: #c5d6de; font-size: 0.98rem; }
+@media (max-width: 760px) { .frentes { grid-template-columns: minmax(0, 1fr); } }
 
-.list { margin-top: 2.5rem; border-top: 1px solid var(--ink); }
-.row {
-  display: grid; grid-template-columns: 2.75rem 11rem minmax(0, 1fr); gap: 1.25rem; align-items: center;
-  padding-block: 1rem; border-bottom: 1px solid var(--rule);
-}
-.row img { width: 2.75rem; height: 2.75rem; border-radius: 9px; background: #fff; border: 1px solid var(--rule); display: block; transition: transform .4s cubic-bezier(.2,.8,.2,1); }
-.row h3 { font-size: 1.2rem; letter-spacing: -0.025em; transition: color .25s; }
-.row p { color: var(--muted); }
-.row:hover h3 { color: var(--accent); }
-.row:hover img { transform: scale(1.06); }
-@media (max-width: 760px) { .row { grid-template-columns: 2.75rem minmax(0, 1fr); gap: 0.15rem 1rem; } .row img { grid-row: 1 / span 2; } .row p { grid-column: 2; font-size: 0.95rem; } }
-.note { margin-top: 1rem; font-size: 0.85rem; color: var(--muted); }
+/* Soluções */
+.solucoes { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); grid-template-rows: auto auto; gap: 1.25rem; margin-top: 2.5rem; }
+.sol { background: var(--cartao); border: 1px solid var(--fio); border-radius: 24px; padding: clamp(1.4rem, 2.6vw, 2.1rem); display: flex; flex-direction: column; transition: border-color .25s, transform .35s cubic-bezier(.2, .8, .2, 1); }
+.sol:hover { border-color: var(--marca); transform: translateY(-3px); }
+.sol.maior { grid-row: 1 / span 2; }
+.sol-cab { display: flex; align-items: center; gap: 1rem; }
+.sol-cab img { width: 4.6rem; height: 4.6rem; flex: none; display: block; border-radius: 23%; box-shadow: 0 0 0 1px var(--fio); }
+.sol-cab img.claro { background: #fff; padding: 0.4rem; }
+.sol h3 { font-size: 1.55rem; font-weight: 700; line-height: 1.1; }
+.sol .tipo { color: var(--suave); font-size: 0.95rem; margin-top: 0.2rem; }
+.sol > p { margin-top: 1.15rem; font-size: 1.08rem; }
+.pontos { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; gap: 1.1rem 1.5rem; }
+.maior .pontos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1.75rem; margin-top: 1.7rem; }
+.pontos li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.1rem 0.75rem; align-items: start; align-content: start; }
+.pontos .i { color: var(--marca); grid-row: 1 / span 2; margin-top: 0.1rem; }
+.pontos b { font: 600 1.02rem/1.35 var(--f-titulo); word-spacing: 0.08em; }
+.pontos span { grid-column: 2; color: var(--suave); font-size: 0.95rem; line-height: 1.45; }
+.sol .ir { margin-top: auto; padding-top: 1.6rem; }
+.sol .ir a { width: 100%; padding-top: 0.9rem; border-top: 1px solid var(--fio); border-bottom: 0; justify-content: space-between; }
+.ir a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 44px; font-weight: 600; color: var(--marca); text-decoration: none; transition: color .2s; }
+.ir a:hover { color: var(--tinta); }
+.ir .i { width: 1.05rem; height: 1.05rem; stroke-width: 2; }
+.nota { margin-top: 1.25rem; font-size: 0.92rem; color: var(--suave); }
+@media (max-width: 900px) { .solucoes { grid-template-columns: minmax(0, 1fr); } .sol.maior { grid-row: auto; } }
+@media (max-width: 520px) { .maior .pontos { grid-template-columns: minmax(0, 1fr); } }
 
-.areas { margin: 1.75rem 0 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 0; font-size: 1.05rem; }
-.areas li { display: flex; align-items: center; }
-.areas li + li::before { content: "/"; color: var(--accent); margin-inline: 0.75rem; }
-.sec .go { margin-top: 2.25rem; }
-@media (max-width: 760px) {
-  .areas { flex-direction: column; gap: 0.35rem; }
-  .areas li + li::before { content: none; }
-  .areas li::before { content: ""; width: 5px; height: 5px; background: var(--accent); margin-right: 0.7rem; }
-  .regs dd { font-size: 0.92rem; }
-}
+/* Consultoria: faixa de cor de ponta a ponta */
+.faixa { margin-top: clamp(4rem, 9vw, 7rem); padding-block: clamp(3.5rem, 8vw, 6rem); background: var(--mar); color: #fff; }
+.faixa .rotulo { color: var(--agua); }
+.faixa h2 { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem); font-weight: 700; line-height: 1.08; margin-top: 0.8rem; max-width: 38rem; }
+.areas { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; }
+.areas li { border-top: 2px solid rgba(255, 255, 255, 0.22); padding-top: 1.2rem; }
+.areas .i { width: 2rem; height: 2rem; color: var(--agua); }
+.areas b { display: block; margin-top: 0.9rem; font: 700 1.2rem/1.25 var(--f-titulo); letter-spacing: -0.01em; word-spacing: 0.08em; }
+.areas span { display: block; margin-top: 0.4rem; color: #cfe0e7; font-size: 0.98rem; line-height: 1.5; }
+.faixa .botoes { margin-top: 2.5rem; }
+@media (max-width: 900px) { .areas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.25rem; } }
+@media (max-width: 480px) { .areas { grid-template-columns: minmax(0, 1fr); } }
 
 /* Rodapé */
-footer { margin-top: clamp(5rem, 10vw, 8rem); border-top: 1px solid var(--rule); }
-footer .wrap { padding-block: 2rem 2.5rem; display: grid; grid-template-columns: 1fr auto; gap: 1.5rem; align-items: end; font-size: 0.85rem; color: var(--muted); }
-@media (max-width: 720px) { footer .wrap { grid-template-columns: 1fr; } }
+footer { background: var(--noite); color: #9fb4bf; font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: end; padding-block: 2.25rem; padding-bottom: max(2.25rem, env(safe-area-inset-bottom, 0px)); }
 .legal { display: grid; gap: 0.25rem; }
-.legal strong { color: var(--ink); font-weight: 500; }
-.links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
-.links a { text-decoration: none; transition: color .2s; }
-.links a:hover { color: var(--accent); }
+.legal strong { color: #fff; font: 600 1rem/1.4 var(--f-titulo); word-spacing: 0.08em; }
+.redes { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; }
+.redes a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: none; font-weight: 500; transition: color .2s; }
+.redes a:hover { color: var(--agua); }
+@media (max-width: 720px) { footer .wrap { grid-template-columns: minmax(0, 1fr); align-items: start; } }
 
+/* Entrada suave das partes, apenas com script e sem pedido de menos movimento */
+.js .sobe { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .8, .2, 1); }
+.js .sobe.visto { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .js .sobe { opacity: 1; transform: none; transition: none; }
+  .botao, .sol { transition: none; }
+  .botao:hover, .sol:hover { transform: none; }
 }
 </style>
+</head>
+<body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="pv-mark" viewBox="0 0 40 40">
-    <rect x="1.5" y="1.5" width="37" height="37" rx="7" fill="none" style="stroke:var(--ink)" stroke-width="1.6"/>
-    <path d="M5 23 H9 C10.5 23 11 16 13.5 16 C16 16 16.5 23 18 23 H20 L23.5 31 L27.5 9 L30.5 23 H32" fill="none" style="stroke:var(--ink)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="33" y="20" width="2.6" height="5" rx="0.5" style="fill:var(--accent)"/>
-  </symbol>
+  <symbol id="i-pulso" viewBox="0 0 24 24"><path d="M2.5 12h4.2l2.3-6.2 4 12.4 2.3-6.2h6.2"/></symbol>
+  <symbol id="i-rede" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18.5" r="2.2"/><circle cx="19" cy="18.5" r="2.2"/><path d="M12 7.2v4.3m0 0-5.4 5.3m5.4-5.3 5.4 5.3"/></symbol>
+  <symbol id="i-conversa" viewBox="0 0 24 24"><path d="M4 5h16v11H9.5L4 20z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l7 2.8v5.4c0 4.4-2.8 7.8-7 9.8-4.2-2-7-5.4-7-9.8V5.800z"/><path d="M9 12l2.2 2.2L15.300 10"/></symbol>
+  <symbol id="i-leitos" viewBox="0 0 24 24"><rect x="3.5" y="4" width="7" height="7" rx="1.6"/><rect x="13.5" y="4" width="7" height="7" rx="1.6"/><rect x="3.5" y="13" width="7" height="7" rx="1.6"/><rect x="13.5" y="13" width="7" height="7" rx="1.6"/></symbol>
+  <symbol id="i-calculo" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.6"/><path d="M8.500 7.500h7"/><path stroke-width="2.4" d="M8.500 12h.01M12 12h.01M15.500 12h.01M8.500 16.200h.01M12 16.200h.01M15.500 16.200h.01"/></symbol>
+  <symbol id="i-escala" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.500" rx="2.6"/><path d="M3.500 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-aviso" viewBox="0 0 24 24"><path d="M6 16.500V11a6 6 0 1 1 12 0v5.500l1.500 2h-15z"/><path d="M10 20.500a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-barras" viewBox="0 0 24 24"><path d="M4 20h16M7 16.500v-4M12 16.500V7M17 16.500v-7"/></symbol>
+  <symbol id="i-livro" viewBox="0 0 24 24"><path d="M12 6.500C10.300 5.300 8 4.800 4.500 5v13c3.500-.2 5.800.3 7.500 1.500 1.700-1.200 4-1.700 7.500-1.500V5c-3.500-.2-5.800.3-7.500 1.500zM12 6.500v13"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M10.300 8.700v6.600l5.200-3.300z"/></symbol>
+  <symbol id="i-prova" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.400 12.200l2.500 2.500 4.700-5.200"/></symbol>
+  <symbol id="i-qr" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2.500v2.500H14zM19 14h1M14 19.500h2M19 18.500v1.500"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12.500" rx="2.600"/><path d="M6.300 10.800h2.600l1.400-3.200 2.500 6.200 1.500-3h3.400M9 20.200h6"/></symbol>
+  <symbol id="i-aparelho" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2.600"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="10" rx="2.600"/><path d="M8.500 10.500V8a3.500 3.500 0 0 1 7 0v2.500M12 14.500v2"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-fora" viewBox="0 0 24 24"><path d="M7 17L17 7M8.500 7H17v8.500"/></symbol>
 </svg>
 
-<header class="top" id="top">
+<header class="topo">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Pedro Vinces">
-      <svg aria-hidden="true"><use href="#pv-mark"/></svg>
+    <a class="marca" href="#inicio" aria-label="Pedro Vinces">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#16303f"/><path d="M6 21h6l3-9 5 17 3-8h5" fill="none" stroke="#7ee8cf" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31.5" cy="21" r="3.2" fill="#7ee8cf"/></svg>
       <span>Pedro Vinces</span>
     </a>
-    <nav class="nav" aria-label="Seções">
-      <a href="#atuacao" data-i18n="nav.work">Atuação</a>
-      <a href="#projetos" data-i18n="nav.projects">Projetos</a>
-      <a href="#consultoria" data-i18n="nav.consult">Consultoria</a>
+    <nav aria-label="Seções">
+      <a href="#atuacao" data-i18n="nav.atua">Atuação</a>
+      <a href="#solucoes" data-i18n="nav.sol">Soluções</a>
+      <a href="#consultoria" data-i18n="nav.cons">Consultoria</a>
     </nav>
-    <div class="tools">
-      <button class="tool" id="lang-toggle" type="button" aria-label="Switch to English">EN</button>
-      <button class="tool" id="theme-toggle" type="button" aria-label="Alternar tema"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
-    </div>
+    <button class="idioma" id="idioma" type="button" aria-label="Switch to English">EN</button>
   </div>
 </header>
 
 <main id="inicio">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="kicker" data-i18n="hero.k">Medicina Intensiva e Tecnologia em Saúde</p>
-        <h1><span class="dr">Dr.</span> Pedro Vinces</h1>
-        <p class="lede" data-i18n="hero.lede">Cuidado intensivo, em todas as linguagens.</p>
-        <div class="go">
-          <a class="arrow-link" href="#projetos"><span data-i18n="go.proj">Projetos</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <a class="arrow-link" href="#consultoria"><span data-i18n="go.consult">Consultoria</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <section class="abre" id="abre">
+    <canvas id="rede" aria-hidden="true"></canvas>
+    <div class="wrap abre-grade">
+      <div id="texto">
+        <p class="antes" data-i18n="abre.antes">Médico intensivista · Tecnologia e inteligência artificial em saúde</p>
+        <h1>Dr. Pedro Vinces</h1>
+        <p class="frase" data-i18n="abre.frase">Cuidado intensivo, em todas as linguagens.</p>
+        <p class="apoio" data-i18n="abre.apoio">Coordeno UTIs de adulto e desenvolvo os sistemas que a equipe usa no plantão: gestão, treinamento e segurança do paciente.</p>
+        <div class="botoes">
+          <a class="botao cheio" href="#solucoes"><span data-i18n="ir.sol">Ver as soluções</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
+          <a class="botao vazado" href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener"><span data-i18n="ir.li">Conversar pelo LinkedIn</span><svg class="i" aria-hidden="true"><use href="#i-fora"/></svg></a>
         </div>
       </div>
-      <figure class="portrait">
-        <img id="portrait" src="assets/pedro.webp" alt="Retrato de Pedro Vinces" width="500" height="595">
+      <figure class="retrato" id="retrato">
+        <img id="foto" src="assets/pedro.webp" alt="Retrato de Pedro Vinces" width="500" height="595">
       </figure>
     </div>
-  </section>
-
-  <div class="monitor" id="strip" aria-hidden="true">
-    <div class="mon-in">
-      <div class="waves">
-        <canvas></canvas>
-        <span class="ch c1">II</span>
-        <span class="ch c2" data-i18n="m.art">PA mmHg</span>
-        <span class="ch c3">Pleth</span>
-      </div>
-      <div class="nums">
-        <div class="n c1"><span data-i18n="m.hr">FC</span><b id="hr">72</b></div>
-        <div class="n c2"><span data-i18n="m.bp">PA</span><b>118/72<small>(87)</small></b></div>
-        <div class="n c3"><span>SpO₂</span><b>97<small>%</small></b></div>
-      </div>
+    <canvas id="pulso" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <dl class="fichas">
+        <div><dt>CRM/RJ</dt><dd>94456-4</dd></div>
+        <div><dt>RQE</dt><dd>54901</dd></div>
+        <div><dt data-i18n="f.titulo">Título de especialista</dt><dd>TEMI · AMIB</dd></div>
+        <div><dt data-i18n="f.grad">Graduação</dt><dd data-i18n="f.uff">Medicina · UFF</dd></div>
+      </dl>
     </div>
-  </div>
-
-  <div class="wrap">
-    <dl class="regs">
-      <div><dt>CRM/RJ</dt><dd>94456-4</dd></div>
-      <div><dt>RQE</dt><dd>54901</dd></div>
-      <div><dt data-i18n="r.spec">Título de especialista</dt><dd>TEMI · AMIB</dd></div>
-      <div><dt data-i18n="r.grad">Graduação</dt><dd data-i18n="r.uff">Medicina · UFF</dd></div>
-    </dl>
-  </div>
+  </section>
 
   <section class="sec" id="atuacao">
     <div class="wrap">
-      <p class="label" data-i18n="l.work">Atuação</p>
-      <div class="cols">
-        <div class="col">
-          <h3 data-i18n="c.clin">Clínica</h3>
-          <div class="item"><b>Hospital Icaraí</b><span data-i18n="w1">Coordenador das UTIs Adulto</span></div>
-          <div class="item"><b>Clínica São Vicente</b><span data-i18n="w2">Médico rotina da UTI Geral</span></div>
-        </div>
-        <div class="col">
-          <h3 data-i18n="c.tech">Tecnologia</h3>
-          <div class="item"><b>PUC-Rio · PUC-RS</b><span data-i18n="w3">Pós-graduação em IA na Saúde</span></div>
-          <div class="item"><b data-i18n="w4.t">Produtos próprios</b><span data-i18n="w4">Gestão, educação e segurança hospitalar</span></div>
-        </div>
+      <p class="rotulo sobe" data-i18n="at.rot">Atuação</p>
+      <h2 class="sobe" data-i18n="at.t">Da beira do leito ao código.</h2>
+      <p class="intro sobe" data-i18n="at.intro">A mesma pessoa que passa visita na UTI desenvolve o sistema que a equipe abre no plantão. Cada tela nasce de um problema real do serviço.</p>
+      <div class="frentes">
+        <article class="frente sobe">
+          <span class="selo"><svg class="i" aria-hidden="true"><use href="#i-pulso"/></svg></span>
+          <h3 data-i18n="at.a">Medicina intensiva</h3>
+          <ul>
+            <li><b>Hospital Icaraí</b><span data-i18n="at.a1">Coordenador das UTIs Adulto</span></li>
+            <li><b>Clínica São Vicente</b><span data-i18n="at.a2">Médico rotina da UTI Geral</span></li>
+            <li><b>AMIB</b><span data-i18n="at.a3">Título de especialista em Medicina Intensiva (TEMI)</span></li>
+          </ul>
+        </article>
+        <article class="frente sobe">
+          <span class="selo"><svg class="i" aria-hidden="true"><use href="#i-rede"/></svg></span>
+          <h3 data-i18n="at.b">Tecnologia e inteligência artificial</h3>
+          <ul>
+            <li><b>PUC-Rio · PUC-RS</b><span data-i18n="at.b1">Pós-graduação em IA na Saúde</span></li>
+            <li><b data-i18n="at.b2t">Produtos próprios</b><span data-i18n="at.b2">Gestão, educação e segurança hospitalar</span></li>
+            <li><b data-i18n="at.b3t">Proteção de dados</b><span data-i18n="at.b3">Projetos conforme a LGPD (Lei nº 13.709/2018)</span></li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="sec" id="projetos">
+  <section class="sec" id="solucoes">
     <div class="wrap">
-      <p class="label" data-i18n="l.proj">Projetos</p>
-      <div>
-        <h2 data-i18n="proj.t">Problemas de hospital, resolvidos em software.</h2>
-        <div class="list">
-          <div class="row">
-            <img src="assets/logo-cti-manager.webp" alt="" width="160" height="160" loading="lazy"><h3>CTI Manager</h3><p data-i18n="p1">Gestão e apoio assistencial para UTIs.</p>
+      <p class="rotulo sobe" data-i18n="so.rot">Soluções</p>
+      <h2 class="sobe" data-i18n="so.t">Problemas de hospital, resolvidos em software.</h2>
+      <div class="solucoes">
+        <article class="sol maior sobe">
+          <div class="sol-cab">
+            <img src="assets/logos/cti-manager.svg" alt="Logo do CTI Manager" width="180" height="180">
+            <div><h3>CTI Manager</h3><p class="tipo" data-i18n="so.cti.tipo">Gestão e apoio assistencial para UTIs</p></div>
           </div>
-          <div class="row">
-            <img src="assets/logo-capacitahub.webp" alt="" width="160" height="160" loading="lazy"><h3>CapacitaHub</h3><p data-i18n="p2">Treinamentos internos com certificação digital.</p>
+          <p data-i18n="so.cti.p">O app do plantão e da coordenação da UTI: comunicação, segurança do paciente, mapa de leitos e ferramentas clínicas.</p>
+          <ul class="pontos">
+            <li><svg class="i" aria-hidden="true"><use href="#i-conversa"/></svg><b data-i18n="so.c1t">Comunicação em tempo real</b><span data-i18n="so.c1">Do leito para a coordenação, com texto, voz, foto e vídeo.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-escudo"/></svg><b>Safety Huddle</b><span data-i18n="so.c2">O roteiro de segurança de cada dia, no celular.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-leitos"/></svg><b data-i18n="so.c3t">Mapa de leitos</b><span data-i18n="so.c3">A ocupação das unidades, lida da passagem de plantão.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-calculo"/></svg><b data-i18n="so.c4t">Escores e calculadoras</b><span data-i18n="so.c4">Apoio ao cálculo na beira do leito. A decisão segue com o médico.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-escala"/></svg><b data-i18n="so.c5t">Escala e Folha</b><span data-i18n="so.c5">A escala de plantão e a folha de pagamento calculada a partir dela.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-aviso"/></svg><b data-i18n="so.c6t">Avisos com confirmação</b><span data-i18n="so.c6">O gestor vê quem leu, pessoa por pessoa.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-barras"/></svg><b data-i18n="so.c7t">Qualidade e indicadores</b><span data-i18n="so.c7">Produtividade, IRAS, lesão por pressão e previsões de alta.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-livro"/></svg><b data-i18n="so.c8t">Biblioteca do serviço</b><span data-i18n="so.c8">Protocolos, fluxogramas, ramais e sobreaviso.</span></li>
+          </ul>
+          <p class="ir"><a href="https://ctimanager.com.br" target="_blank" rel="noopener">ctimanager.com.br<svg class="i" aria-hidden="true"><use href="#i-fora"/></svg></a></p>
+        </article>
+        <article class="sol sobe">
+          <div class="sol-cab">
+            <img src="assets/logos/capacitahub.svg" alt="Logo do CapacitaHub" width="180" height="180">
+            <div><h3>CapacitaHub</h3><p class="tipo" data-i18n="so.cap.tipo">Treinamento com certificado</p></div>
           </div>
-          <div class="row">
-            <img src="assets/logo-vigillant.webp" alt="" width="160" height="160" loading="lazy"><h3>Vigillant</h3><p data-i18n="p3">Notificações hospitalares e gestão de documentos.</p>
+          <p data-i18n="so.cap.p">Treinamento em vídeo com avaliação e certificado, para hospitais e empresas.</p>
+          <ul class="pontos">
+            <li><svg class="i" aria-hidden="true"><use href="#i-video"/></svg><b data-i18n="so.k1t">Cursos em vídeo</b><span data-i18n="so.k1">Módulos e aulas, com o progresso guardado.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-prova"/></svg><b data-i18n="so.k3t">Avaliação com nota mínima</b><span data-i18n="so.k3">Nota mínima, tentativas e prazo definidos pelo gestor.</span></li>
+            <li><svg class="i" aria-hidden="true"><use href="#i-qr"/></svg><b data-i18n="so.k2t">Certificado com QR Code</b><span data-i18n="so.k2">Em PDF, com conferência numa página pública.</span></li>
+          </ul>
+          <p class="ir"><a href="https://capacitahub.net" target="_blank" rel="noopener">capacitahub.net<svg class="i" aria-hidden="true"><use href="#i-fora"/></svg></a></p>
+        </article>
+        <article class="sol sobe">
+          <div class="sol-cab">
+            <img class="claro" src="assets/logos/vigillant.webp" alt="Logo do Vigillant" width="160" height="160" loading="lazy">
+            <div><h3>Vigillant</h3><p class="tipo" data-i18n="so.vig.tipo">Segurança e documentos</p></div>
           </div>
-        </div>
-        <p class="note" data-i18n="lgpd">Todos os projetos seguem a LGPD (Lei nº 13.709/2018).</p>
+          <p data-i18n="so.vig.p">Notificações hospitalares e gestão de documentos.</p>
+        </article>
       </div>
+      <p class="nota sobe" data-i18n="so.lgpd">Todos os projetos seguem a LGPD (Lei nº 13.709/2018).</p>
     </div>
   </section>
 
-  <section class="sec" id="consultoria">
+  <section class="faixa" id="consultoria">
     <div class="wrap">
-      <p class="label" data-i18n="l.cons">Consultoria</p>
-      <div>
-        <h2 data-i18n="cons.t">Para quem constrói ou gerencia saúde.</h2>
-        <ul class="areas">
-          <li data-i18n="a1">Gestão de UTI</li>
-          <li data-i18n="a2">Produto digital em saúde</li>
-          <li data-i18n="a3">IA aplicada</li>
-          <li data-i18n="a4">Dados e LGPD</li>
-        </ul>
-        <div class="go">
-          <a class="arrow-link" href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener"><span data-i18n="go.li">Conversar pelo LinkedIn</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
-        </div>
+      <p class="rotulo sobe" data-i18n="co.rot">Consultoria</p>
+      <h2 class="sobe" data-i18n="co.t">Para quem constrói ou gerencia saúde.</h2>
+      <ul class="areas">
+        <li class="sobe"><svg class="i" aria-hidden="true"><use href="#i-monitor"/></svg><b data-i18n="co.a1t">Gestão de UTI</b><span data-i18n="co.a1">Rotinas, indicadores e comunicação da equipe.</span></li>
+        <li class="sobe"><svg class="i" aria-hidden="true"><use href="#i-aparelho"/></svg><b data-i18n="co.a2t">Produto digital em saúde</b><span data-i18n="co.a2">Do problema do plantão ao sistema em uso.</span></li>
+        <li class="sobe"><svg class="i" aria-hidden="true"><use href="#i-rede"/></svg><b data-i18n="co.a3t">IA aplicada</b><span data-i18n="co.a3">Onde a inteligência artificial ajuda, com a decisão nas mãos do médico.</span></li>
+        <li class="sobe"><svg class="i" aria-hidden="true"><use href="#i-cadeado"/></svg><b data-i18n="co.a4t">Dados e LGPD</b><span data-i18n="co.a4">Acesso por perfil, auditoria e proteção de dados sensíveis.</span></li>
+      </ul>
+      <div class="botoes sobe">
+        <a class="botao cheio" href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener"><span data-i18n="ir.li">Conversar pelo LinkedIn</span><svg class="i" aria-hidden="true"><use href="#i-fora"/></svg></a>
       </div>
     </div>
   </section>
@@ -330,11 +351,11 @@ footer .wrap { padding-block: 2rem 2.5rem; display: grid; grid-template-columns:
 <footer>
   <div class="wrap">
     <div class="legal">
-      <strong>Dr. Pedro Vinces · <span data-i18n="ft.spec">Medicina Intensiva</span></strong>
+      <strong>Dr. Pedro Vinces · <span data-i18n="ro.esp">Medicina Intensiva</span></strong>
       <span>CRM/RJ 94456-4 · RQE 54901</span>
-      <span data-i18n="ft.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
+      <span data-i18n="ro.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
     </div>
-    <div class="links">
+    <div class="redes">
       <a href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/pedrovinces" target="_blank" rel="noopener">GitHub</a>
       <a href="https://orcid.org/0009-0008-5759-0853" target="_blank" rel="noopener">ORCID</a>
@@ -344,248 +365,239 @@ footer .wrap { padding-block: 2rem 2.5rem; display: grid; grid-template-columns:
 
 <script>
 (function () {
-  var store = {
-    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  var raiz = document.documentElement;
+  raiz.classList.add("js");
+  var guarda = {
+    ler: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    por: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   };
-  var root = document.documentElement;
-  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var parado = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* Idioma */
+  /* Idioma: o português está no HTML; o inglês, aqui (mesmas chaves dos atributos data-i18n). */
   var EN = {
-    "nav.work": "Work", "nav.projects": "Projects", "nav.consult": "Consulting",
-    "hero.k": "Critical Care Medicine and Health Technology",
-    "hero.lede": "Intensive care, in every language.",
-    "go.proj": "Projects", "go.consult": "Consulting", "m.art": "ABP mmHg", "m.hr": "HR", "m.bp": "ABP",
-    "r.spec": "Board certification", "r.grad": "Medical degree", "r.uff": "MD · UFF",
-    "l.work": "Work", "c.clin": "Clinical", "c.tech": "Technology",
-    "w1": "Head of Adult ICUs", "w2": "Attending physician, General ICU",
-    "w3": "Postgraduate program in AI in Healthcare", "w4.t": "Own products", "w4": "Hospital management, education and safety",
-    "l.proj": "Projects", "proj.t": "Hospital problems, solved in software.",
-    "p1": "Management and clinical support for ICUs.",
-    "p2": "In-house training with digital certificates.",
-    "p3": "Hospital notifications and document management.",
-    "lgpd": "Every project follows Brazil's data protection law (LGPD, Law 13,709/2018).",
-    "l.cons": "Consulting", "cons.t": "For those who build or manage healthcare.",
-    "a1": "ICU management", "a2": "Digital health products", "a3": "Applied AI", "a4": "Data and privacy",
-    "go.li": "Talk on LinkedIn",
-    "ft.spec": "Critical Care Medicine",
-    "ft.cfm": "Informational content, in accordance with Federal Council of Medicine Resolution 2,336/2023."
+    "nav.atua": "Work", "nav.sol": "Solutions", "nav.cons": "Consulting",
+    "abre.antes": "Critical care physician · Technology and artificial intelligence in healthcare",
+    "abre.frase": "Intensive care, in every language.",
+    "abre.apoio": "I lead adult ICUs and develop the systems the team uses on shift: management, training and patient safety.",
+    "ir.sol": "See the solutions", "ir.li": "Talk on LinkedIn",
+    "f.titulo": "Board certification", "f.grad": "Medical degree", "f.uff": "MD · UFF",
+    "at.rot": "Work", "at.t": "From the bedside to the code.",
+    "at.intro": "The same person who rounds in the ICU develops the system the team opens on shift. Every screen starts from a real problem of the unit.",
+    "at.a": "Critical care medicine", "at.a1": "Head of Adult ICUs", "at.a2": "Attending physician, General ICU",
+    "at.a3": "Board certification in Critical Care Medicine (TEMI)",
+    "at.b": "Technology and artificial intelligence", "at.b1": "Postgraduate program in AI in Healthcare",
+    "at.b2t": "Own products", "at.b2": "Hospital management, education and safety",
+    "at.b3t": "Data protection", "at.b3": "Projects in line with Brazil's data protection law (LGPD, Law 13,709/2018)",
+    "so.rot": "Solutions", "so.t": "Hospital problems, solved in software.",
+    "so.cti.tipo": "Management and clinical support for ICUs",
+    "so.cti.p": "The app for the ICU shift and its coordination: communication, patient safety, bed map and clinical tools.",
+    "so.c1t": "Real-time communication", "so.c1": "From the bedside to the coordination, with text, voice, photo and video.",
+    "so.c2": "The daily safety checklist, on the phone.",
+    "so.c3t": "Bed map", "so.c3": "Unit occupancy, read from the shift handover.",
+    "so.c4t": "Scores and calculators", "so.c4": "Calculation support at the bedside. The decision stays with the physician.",
+    "so.c5t": "Schedule and Payroll", "so.c5": "The shift schedule and the payroll calculated from it.",
+    "so.c6t": "Notices with read receipts", "so.c6": "The manager sees who read, person by person.",
+    "so.c7t": "Quality and indicators", "so.c7": "Productivity, healthcare-associated infections, pressure injuries and discharge forecasts.",
+    "so.c8t": "Unit library", "so.c8": "Protocols, flowcharts, extensions and on-call lists.",
+    "so.cap.tipo": "Training with certificates",
+    "so.cap.p": "Video training with assessment and certificate, for hospitals and companies.",
+    "so.k1t": "Video courses", "so.k1": "Modules and lessons, with progress saved.",
+    "so.k3t": "Assessment with a passing grade", "so.k3": "Passing grade, attempts and deadline set by the manager.",
+    "so.k2t": "Certificate with QR Code", "so.k2": "In PDF, verifiable on a public page.",
+    "so.vig.tipo": "Safety and documents", "so.vig.p": "Hospital notifications and document management.",
+    "so.lgpd": "Every project follows Brazil's data protection law (LGPD, Law 13,709/2018).",
+    "co.rot": "Consulting", "co.t": "For those who build or manage healthcare.",
+    "co.a1t": "ICU management", "co.a1": "Routines, indicators and team communication.",
+    "co.a2t": "Digital health products", "co.a2": "From the problem on shift to the system in use.",
+    "co.a3t": "Applied AI", "co.a3": "Where artificial intelligence helps, with the decision in the physician's hands.",
+    "co.a4t": "Data and privacy", "co.a4": "Role-based access, audit trail and protection of sensitive data.",
+    "ro.esp": "Critical Care Medicine",
+    "ro.cfm": "Informational content, in accordance with Federal Council of Medicine Resolution 2,336/2023."
+  };
+  var ALT = {
+    pt: ["Retrato de Pedro Vinces", "Logo do CTI Manager", "Logo do CapacitaHub", "Logo do Vigillant"],
+    en: ["Portrait of Pedro Vinces", "CTI Manager logo", "CapacitaHub logo", "Vigillant logo"]
   };
   var PT = {};
-  document.querySelectorAll("[data-i18n]").forEach(function (el) { PT[el.getAttribute("data-i18n")] = el.innerHTML; });
-  var img = document.getElementById("portrait");
-  var ALT = { pt: img.alt, en: "Portrait of Pedro Vinces" };
-  var lang = "pt";
-  var langBtn = document.getElementById("lang-toggle");
-  function setLang(l) {
-    lang = l;
-    var dict = l === "en" ? EN : PT;
-    document.querySelectorAll("[data-i18n]").forEach(function (el) {
-      var k = el.getAttribute("data-i18n");
-      if (dict[k] != null) el.innerHTML = dict[k];
-    });
-    img.alt = ALT[l];
-    root.lang = l === "en" ? "en" : "pt-BR";
-    langBtn.textContent = l === "en" ? "PT" : "EN";
-    langBtn.setAttribute("aria-label", l === "en" ? "Mudar para português" : "Switch to English");
-    store.set("pv-lang", l);
-    if (window.__strip) window.__strip.redraw();
+  var marcados = document.querySelectorAll("[data-i18n]");
+  marcados.forEach(function (el) { PT[el.getAttribute("data-i18n")] = el.innerHTML; });
+  var imagens = document.querySelectorAll("main img");
+  var botaoIdioma = document.getElementById("idioma");
+  var idioma = "pt";
+  function trocarIdioma(l) {
+    idioma = l;
+    var d = l === "en" ? EN : PT;
+    marcados.forEach(function (el) { var k = el.getAttribute("data-i18n"); if (d[k] != null) el.innerHTML = d[k]; });
+    imagens.forEach(function (im, i) { if (ALT[l][i]) im.alt = ALT[l][i]; });
+    raiz.lang = l === "en" ? "en" : "pt-BR";
+    botaoIdioma.textContent = l === "en" ? "PT" : "EN";
+    botaoIdioma.setAttribute("aria-label", l === "en" ? "Mudar para português" : "Switch to English");
+    guarda.por("pv-lang", l);
+    if (montar) setTimeout(montar, 60);          /* o texto muda de altura: a rede acompanha */
   }
-  if (store.get("pv-lang") === "en") setLang("en");
-  langBtn.addEventListener("click", function () { setLang(lang === "en" ? "pt" : "en"); });
+  var montar = null;
+  botaoIdioma.addEventListener("click", function () { trocarIdioma(idioma === "en" ? "pt" : "en"); });
 
-  /* Tema */
-  var saved = store.get("pv-theme");
-  if (saved === "light" || saved === "dark") root.setAttribute("data-theme", saved);
-  document.getElementById("theme-toggle").addEventListener("click", function () {
-    var cur = root.getAttribute("data-theme") || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-    var next = cur === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    store.set("pv-theme", next);
-    if (window.__strip) window.__strip.colors();
-  });
-
-  /* Cabeçalho */
-  var top = document.getElementById("top");
-  function onScroll() { top.classList.toggle("scrolled", window.scrollY > 8); }
-  window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
-
-  /* Monitor multiparamétrico: a varredura risca ECG, pressão arterial e pletismografia ao mesmo tempo.
-     No meio da tela cada curva relaxa e a varredura passa a escrever código na cor do próprio canal. */
-  var strip = document.getElementById("strip");
-  var area = strip.querySelector(".waves");
-  var cv = area.querySelector("canvas"), cx = cv.getContext("2d");
-  var hrEl = document.getElementById("hr");
-  var CH = [
-    { color: "--ch1", wave: ecg,   soft: function (p) { return 0.16 * g(p, 0.31, 0.07) + 0.07 * g(p, 0.58, 0.07); }, base: 0.70, amp: 0.62 },
-    { color: "--ch2", wave: art,   soft: function (p) { return 0.30 + 0.12 * g(p, 0.46, 0.12); },                    base: 0.86, amp: 0.66 },
-    { color: "--ch3", wave: pleth, soft: function (p) { return 0.25 + 0.12 * g(p, 0.56, 0.12); },                    base: 0.86, amp: 0.62 }
-  ];
-  var CODE = {
-    pt: ["if (fc > 100) { alertar(\"taquicardia\"); }   ", "const pam = (pas + 2 * pad) / 3;   ", "spo2.alvo = [92, 96];   "],
-    en: ["if (hr > 100) { alert(\"tachycardia\"); }   ", "const map = (sbp + 2 * dbp) / 3;   ", "spo2.target = [92, 96];   "]
-  };
-  var W, H, RH, dpr, SPEED, SPACING = 7.6, GAP = 22;
-  var ys, chars, cursor = 0, phase = 0.05, rr = 830, beatAmp = 1, textIdx = [0, 0, 0], hrShown = 72;
-  var running = true, last = 0, colorsNow = ["#11875a", "#cf3b3b", "#1f7fb8"];
-  function colors() {
-    var cs = getComputedStyle(root);
-    colorsNow = CH.map(function (c, i) { return cs.getPropertyValue(c.color).trim() || colorsNow[i]; });
-    draw();
+  /* Entrada das partes ao rolar */
+  var partes = document.querySelectorAll(".sobe");
+  if (parado || !("IntersectionObserver" in window)) {
+    partes.forEach(function (el) { el.classList.add("visto"); });
+  } else {
+    var olho = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("visto"); olho.unobserve(e.target); } });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    partes.forEach(function (el) { olho.observe(el); });
   }
 
-  function g(x, mu, s) { return Math.exp(-((x - mu) * (x - mu)) / (2 * s * s)); }
+  /* Abertura: um traçado de ECG corre na base; a cada batimento, uma onda sai do retrato e acende
+     os pontos e as ligações de uma rede, como um sinal que passa de neurônio em neurônio. */
+  var abre = document.getElementById("abre");
+  var retrato = document.getElementById("retrato");
+  var texto = document.getElementById("texto");
+  var rede = document.getElementById("rede"), rx = rede.getContext("2d");
+  var pulso = document.getElementById("pulso"), px = pulso.getContext("2d");
+  var W = 0, H = 0, PW = 0, PH = 0, dpr = 1;
+  var nos = [], fios = [], ondas = [], centro = { x: 0, y: 0, r: 0 }, alcance = 1;
+  var ys = null, pena = 0, fase = 0.05, rr = 830, VEL = 0.15, VAO = 20, bate = 0;
+  var ligado = true, antes = 0, resto = 0;
+
+  function sorteio(s) {                       /* sorteio com semente: a rede nasce sempre igual */
+    return function () { s |= 0; s = s + 0x6D2B79F5 | 0; var t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+  }
+  function sino(x, m, s) { return Math.exp(-((x - m) * (x - m)) / (2 * s * s)); }
   function ecg(p) {
-    return 0.11 * g(p, 0.16, 0.028) - 0.10 * g(p, 0.285, 0.009)
-         + 1.00 * g(p, 0.31, 0.011) - 0.24 * g(p, 0.335, 0.011)
-         + 0.22 * g(p, 0.56, 0.05);
-  }
-  /* pressão arterial invasiva: subida rápida, pico sistólico, incisura dicrótica e descida diastólica */
-  function art(p) {
-    var q = (p - 0.36 + 1) % 1;
-    var up = q < 0.09 ? q / 0.09 : 0;
-    var sys = q < 0.09 ? 0.15 + 0.85 * up * up * (3 - 2 * up) : 0.15 + 0.85 * Math.exp(-(q - 0.09) / 0.11);
-    var dic = 0.16 * g(q, 0.30, 0.035) - 0.05 * g(q, 0.25, 0.012);
-    var dia = 0.22 * Math.exp(-q / 0.9) * (q > 0.09 ? 1 : up);
-    return Math.max(0.12, sys * 0.8 + dic + dia);
-  }
-  /* pletismografia: mais lenta e arredondada, atrasada em relação ao QRS */
-  function pleth(p) {
-    var q = (p - 0.42 + 1) % 1;
-    return 0.12 + 0.78 * g(q, 0.16, 0.075) + 0.22 * g(q, 0.36, 0.07) + 0.1 * Math.exp(-q / 0.5) * (q > 0.16 ? 1 : 0);
-  }
-  function smooth(a, b, x) { var t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); }
-  function zone() { var n = W < 560; return [W * (n ? 0.3 : 0.42), W * (n ? 0.78 : 0.72)]; }
-  function hexA(c, a) {
-    var n = parseInt(c.slice(1), 16);
-    return "rgba(" + (n >> 16 & 255) + "," + (n >> 8 & 255) + "," + (n & 255) + "," + a + ")";
+    return 0.11 * sino(p, 0.16, 0.028) - 0.10 * sino(p, 0.285, 0.009) + 1.00 * sino(p, 0.31, 0.011) - 0.24 * sino(p, 0.335, 0.011) + 0.22 * sino(p, 0.56, 0.05);
   }
 
-  /* a varredura avança dx pixels; o ciclo cardíaco segue no tempo, com leve variação entre batimentos */
-  function pen(dx) {
-    var z = zone();
-    for (var i = 0; i < dx; i++) {
-      var x = Math.floor(cursor);
-      phase += 1 / SPEED / rr;
-      if (phase >= 1) {
-        phase -= 1;
-        rr = 830 * (0.95 + Math.random() * 0.1);
-        beatAmp = 0.94 + Math.random() * 0.1;
-        hrShown = Math.round(hrShown * 0.6 + (60000 / rr) * 0.4);
-        if (hrEl) hrEl.textContent = hrShown;
-      }
-      if (x <= W) {
-        var m = smooth(z[0] - 70, z[0] + (z[1] - z[0]) * 0.55, x);
-        for (var c = 0; c < 3; c++) {
-          var ch = CH[c], top = c * RH;
-          ys[c][x] = top + RH * ch.base - (ch.wave(phase) * beatAmp * (1 - m) + ch.soft(phase) * m) * RH * ch.amp;
-        }
-        var k = Math.round(x / SPACING);
-        if (Math.abs(k * SPACING - x) < 0.5 && x >= z[0]) {
-          for (var c2 = 0; c2 < 3; c2++) { var s = CODE[lang][c2]; chars[c2][k] = s[textIdx[c2]++ % s.length]; }
-        }
-      }
-      cursor += 1;
-      if (cursor > W + GAP) cursor = 0;
-    }
-  }
-
-  function resize() {
+  montar = function () {
+    var a = abre.getBoundingClientRect(), f = retrato.getBoundingClientRect();
     dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = area.clientWidth; H = area.clientHeight; RH = H / 3;
-    cv.width = W * dpr; cv.height = H * dpr;
-    cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    SPEED = 0.2;                               /* px por ms: cerca de 166 px por batimento a 72 bpm */
-    ys = [0, 1, 2].map(function () { return new Float32Array(W + 2).fill(NaN); });
-    chars = [{}, {}, {}]; textIdx = [0, 0, 0];
-    /* a tela abre já preenchida por uma varredura anterior; a nova começa da esquerda */
-    cursor = 0; pen(W + 1); cursor = 0;
-    colors();
+    W = Math.round(a.width); H = Math.round(a.height);
+    rede.width = W * dpr; rede.height = H * dpr; rx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    PW = pulso.clientWidth; PH = pulso.clientHeight;
+    pulso.width = PW * dpr; pulso.height = PH * dpr; px.setTransform(dpr, 0, 0, dpr, 0, 0);
+    centro.x = f.left - a.left + f.width / 2; centro.y = f.top - a.top + f.height / 2; centro.r = f.width / 2 + 10;
+    /* a rede não passa por cima do texto: mede onde as letras estão de verdade */
+    var cx = { l: 1e9, t: 1e9, r: -1e9, b: -1e9 }, faixaY = pulso.getBoundingClientRect().top - a.top;
+    Array.prototype.forEach.call(texto.children, function (el) {
+      var g = document.createRange(); g.selectNodeContents(el); var q = g.getBoundingClientRect();
+      if (!q.width) return;
+      cx.l = Math.min(cx.l, q.left - a.left); cx.t = Math.min(cx.t, q.top - a.top); cx.r = Math.max(cx.r, q.right - a.left); cx.b = Math.max(cx.b, q.bottom - a.top);
+    });
+    var folga = W < 860 ? 14 : 34;
+    cx.l -= folga; cx.t -= folga; cx.r += folga; cx.b += folga;
+    function noTexto(x, y) { return x > cx.l && x < cx.r && y > cx.t && y < cx.b; }
+    function cruzaTexto(p, q) { for (var s = 0; s <= 8; s++) { if (noTexto(p.x + (q.x - p.x) * s / 8, p.y + (q.y - p.y) * s / 8)) return true; } return false; }
+
+    var estreito = W < 860, passo = estreito ? 58 : 82, R = sorteio(11);
+    alcance = estreito ? Math.min(W * 0.78, 330) : Math.min(W * 0.46, 640);
+    var colunas = Math.ceil(W / passo) + 1, linhas = Math.ceil(H / passo) + 1, grade = [];
+    nos = []; fios = [];
+    for (var j = 0; j < linhas; j++) for (var i = 0; i < colunas; i++) {
+      var x = (i + 0.12 + R() * 0.76) * passo, y = (j + 0.12 + R() * 0.76) * passo;
+      var d = Math.hypot(x - centro.x, y - centro.y), perto = 1 - (d - centro.r) / (alcance - centro.r);
+      var fica = d > centro.r + 14 && perto > 0 && R() < 0.3 + perto * 0.75 && y < faixaY - 10 && !noTexto(x, y);
+      var no = fica ? { x: x, y: y, d: d, t: 1.1 + R() * 1.5, f: Math.min(1, perto * 1.25) } : null;
+      grade.push(no); if (no) nos.push(no);
+    }
+    function em(i, j) { return i >= 0 && j >= 0 && i < colunas && j < linhas ? grade[j * colunas + i] : null; }
+    var vizinhos = [[1, 0, 0.78], [0, 1, 0.78], [1, 1, 0.34], [-1, 1, 0.34]];
+    for (j = 0; j < linhas; j++) for (i = 0; i < colunas; i++) {
+      var n1 = em(i, j); if (!n1) continue;
+      for (var v = 0; v < 4; v++) {
+        var n2 = em(i + vizinhos[v][0], j + vizinhos[v][1]);
+        if (n2 && R() < vizinhos[v][2] && !cruzaTexto(n1, n2)) fios.push({ a: n1, b: n2, d: (n1.d + n2.d) / 2, f: Math.min(n1.f, n2.f) });
+      }
+    }
+    nos.slice().sort(function (p, q) { return p.d - q.d; }).slice(0, estreito ? 7 : 9).forEach(function (n) {
+      var k = centro.r / n.d;                 /* raios: da borda do retrato aos pontos mais próximos */
+      fios.push({ a: { x: centro.x + (n.x - centro.x) * k, y: centro.y + (n.y - centro.y) * k }, b: n, d: (centro.r + n.d) / 2, f: 1 });
+    });
+
+    ys = new Float32Array(PW + 2).fill(NaN);
+    pena = 0; fase = 0.05; ondas = [];
+    riscar(PW + 1, true); pena = 0;           /* a faixa abre já preenchida por uma varredura anterior */
+    if (parado) { ondas = [{ r: centro.r + (alcance - centro.r) * 0.45, a: 1 }]; }
+    desenhar();
+  };
+
+  function bater() {
+    ondas.push({ r: centro.r, a: 1 });
+    setTimeout(function () { if (ligado) ondas.push({ r: centro.r, a: 0.42 }); }, 170);
+    bate = 1;
   }
-
-  function draw() {
-    if (!W) return;
-    cx.clearRect(0, 0, W, H);
-    var z = zone(), a = z[0], b = z[1], live = !still;
-    function hidden(x) { return live && x > cursor && x < cursor + GAP; }
-    cx.lineWidth = 1.6; cx.lineJoin = "round"; cx.lineCap = "round";
-    cx.textAlign = "center"; cx.textBaseline = "middle";
-    for (var c = 0; c < 3; c++) {
-      var col = colorsNow[c], y = ys[c];
-      var grad = cx.createLinearGradient(a, 0, b, 0);
-      for (var i = 0; i <= 8; i++) { var t = i / 8; grad.addColorStop(t, hexA(col, (1 - t * t * (3 - 2 * t)).toFixed(3))); }
-      cx.strokeStyle = grad;
-      cx.beginPath();
-      var down = false;
-      for (var x = 0; x <= Math.min(b, W); x++) {
-        if (hidden(x) || isNaN(y[x])) { down = false; continue; }
-        if (!down) { cx.moveTo(x, y[x]); down = true; } else cx.lineTo(x, y[x]);
-      }
-      cx.stroke();
-
-      cx.fillStyle = col;
-      for (var k = Math.ceil(a / SPACING); k * SPACING <= W; k++) {
-        var gx = Math.round(k * SPACING), chr = chars[c][k];
-        if (!chr || chr === " " || hidden(gx) || isNaN(y[gx])) continue;
-        var t2 = smooth(a, b, gx);
-        if (t2 < 0.02) continue;
-        var y1 = y[Math.min(W, gx + 1)], y0 = y[Math.max(0, gx - 1)];
-        var ang = isNaN(y1) || isNaN(y0) ? 0 : Math.atan2(y1 - y0, 2);
-        cx.save();
-        cx.translate(gx, y[gx]);
-        cx.rotate(ang * 0.8);
-        cx.globalAlpha = t2;
-        cx.font = "500 " + (7 + 4 * t2).toFixed(1) + "px 'JetBrains Mono', monospace";
-        cx.fillText(chr, 0, 0);
-        cx.restore();
-      }
-      cx.globalAlpha = 1;
-
-      /* ponta da varredura: ponto na curva que vira cursor de texto na zona de código */
-      var px = Math.floor(cursor);
-      if (live && px <= W && !isNaN(y[px])) {
-        var tc = smooth(a, b, px);
-        cx.globalAlpha = 1 - tc;
-        cx.beginPath(); cx.arc(px, y[px], 2.2, 0, Math.PI * 2); cx.fill();
-        cx.globalAlpha = tc;
-        cx.fillRect(px + 3, y[px] - 6, 2, 12);
-        cx.globalAlpha = 1;
-      }
+  /* a pena avança n pixels; o ciclo cardíaco segue no tempo, com leve variação entre batimentos */
+  function riscar(n, mudo) {
+    for (var i = 0; i < n; i++) {
+      var x = Math.floor(pena), faseAntes = fase;
+      fase += 1 / VEL / rr;
+      if (!mudo && faseAntes < 0.31 && fase >= 0.31) bater();
+      if (fase >= 1) { fase -= 1; rr = 830 * (0.95 + Math.random() * 0.1); }
+      if (x <= PW) ys[x] = PH * 0.66 - ecg(fase) * PH * 0.56;
+      pena += 1; if (pena > PW + VAO) pena = 0;
     }
   }
 
-  function frame(ts) {
-    if (!running) return;
-    var dt = last ? Math.min(50, ts - last) : 16; last = ts;
-    var adv = dt * SPEED + (frame.rest || 0);
-    var whole = Math.floor(adv); frame.rest = adv - whole;
-    pen(whole);
-    draw();
-    requestAnimationFrame(frame);
+  function desenhar() {
+    if (!W) return;
+    rx.clearRect(0, 0, W, H);
+    var vao = alcance - centro.r;
+    function luz(d) {
+      var g = 0;
+      for (var k = 0; k < ondas.length; k++) { var o = ondas[k], u = (d - o.r) / 46; g += o.a * (1 - (o.r - centro.r) / vao) * Math.exp(-u * u); }
+      return g > 1 ? 1 : g < 0 ? 0 : g;
+    }
+    rx.lineWidth = 1; rx.lineCap = "round";
+    for (var i = 0; i < fios.length; i++) {
+      var f = fios[i], l = luz(f.d);
+      rx.strokeStyle = "rgba(126,232,207," + (0.13 * f.f + 0.62 * l * f.f).toFixed(3) + ")";
+      rx.lineWidth = 1 + l * 0.8;
+      rx.beginPath(); rx.moveTo(f.a.x, f.a.y); rx.lineTo(f.b.x, f.b.y); rx.stroke();
+    }
+    for (i = 0; i < nos.length; i++) {
+      var n = nos[i], l2 = luz(n.d);
+      if (l2 > 0.04) { rx.fillStyle = "rgba(126,232,207," + (0.16 * l2 * n.f).toFixed(3) + ")"; rx.beginPath(); rx.arc(n.x, n.y, n.t + 5 + l2 * 5, 0, 6.2832); rx.fill(); }
+      rx.fillStyle = "rgba(" + Math.round(126 + 129 * l2) + "," + Math.round(232 + 23 * l2) + "," + Math.round(207 + 48 * l2) + "," + (0.42 * n.f + 0.58 * l2 * n.f).toFixed(3) + ")";
+      rx.beginPath(); rx.arc(n.x, n.y, n.t + l2 * 1.4, 0, 6.2832); rx.fill();
+    }
+
+    px.clearRect(0, 0, PW, PH);
+    px.lineWidth = 1.8; px.lineJoin = "round"; px.lineCap = "round"; px.strokeStyle = "#ff7a6b";
+    px.beginPath();
+    var baixo = false;
+    for (var x = 0; x <= PW; x++) {
+      if ((!parado && x > pena && x < pena + VAO) || isNaN(ys[x])) { baixo = false; continue; }
+      if (!baixo) { px.moveTo(x, ys[x]); baixo = true; } else px.lineTo(x, ys[x]);
+    }
+    px.stroke();
+    var p = Math.floor(pena);
+    if (!parado && p <= PW && !isNaN(ys[p])) { px.fillStyle = "#ffd2cc"; px.beginPath(); px.arc(p, ys[p], 2.6, 0, 6.2832); px.fill(); }
   }
 
-  window.__strip = { colors: colors, redraw: function () { resize(); } };
-  window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", colors);
-  var rt;
-  window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(resize, 120); });
-  function go() { resize(); if (!still) requestAnimationFrame(frame); }
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(go); else go();
-
-  if (!still && "IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) {
-      var vis = es[0].isIntersecting;
-      if (vis && !running) { running = true; last = 0; requestAnimationFrame(frame); }
-      running = vis;
-    }).observe(strip);
+  function quadro(ts) {
+    if (!ligado) return;
+    var dt = antes ? Math.min(50, ts - antes) : 16; antes = ts;
+    var andar = dt * VEL + resto, inteiro = Math.floor(andar); resto = andar - inteiro;
+    riscar(inteiro);
+    for (var k = ondas.length - 1; k >= 0; k--) { ondas[k].r += dt * 0.4; if (ondas[k].r > alcance + 60) ondas.splice(k, 1); }
+    if (bate > 0) { bate = Math.max(0, bate - dt / 520); retrato.style.setProperty("--b", bate.toFixed(3)); }
+    desenhar();
+    requestAnimationFrame(quadro);
   }
-  document.addEventListener("visibilitychange", function () {
-    if (still) return;
-    if (document.hidden) running = false;
-    else if (!running) { running = true; last = 0; requestAnimationFrame(frame); }
-  });
+  function acordar() { if (parado || ligado) return; ligado = true; antes = 0; requestAnimationFrame(quadro); }
+
+  var espera;
+  window.addEventListener("resize", function () { clearTimeout(espera); espera = setTimeout(montar, 140); });
+  function comecar() { montar(); if (!parado) requestAnimationFrame(quadro); }
+  if (guarda.ler("pv-lang") === "en") trocarIdioma("en");
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(comecar); else comecar();
+  document.getElementById("foto").addEventListener("load", function () { if (W) montar(); });
+
+  if (!parado && "IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { if (es[0].isIntersecting) acordar(); else ligado = false; }).observe(abre);
+  }
+  document.addEventListener("visibilitychange", function () { if (document.hidden) ligado = false; else acordar(); });
 })();
 </script>
-<!-- page:end -->
 </body>
 </html>
