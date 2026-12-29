@@ -4,14 +4,14 @@ Página pessoal e profissional do Dr. Pedro Vinces (Medicina Intensiva, tecnolog
 
 Site estático num único `index.html` (CSS e JS embutidos), com os arquivos de apoio em `assets/`:
 
-- `assets/pedro.webp`: retrato.
+- `assets/pedro.webp`: retrato. Aparece apenas no rodapé, pequeno (pedido do responsável: o destaque da página é o nome e a atividade, e não a foto).
 - `assets/logos/`: logos do CTI Manager, do CapacitaHub (cópias dos ícones oficiais de cada sistema) e do Vigillant.
 - `assets/fontes/`: Plus Jakarta Sans (títulos) e Inter (texto), servidas pelo próprio site. A página não faz pedido a nenhum outro endereço.
 
 ## Desenho
 
 - Cores tiradas das marcas dos sistemas: azul-noite `#0e1b26`, azul-petróleo `#0b5468`, verde-água `#7ee8cf` e azul `#1b8fb8`. O coral `#ff7a6b` aparece apenas no traçado do pulso.
-- Abertura: um traçado de ECG corre na base e, a cada batimento, uma onda sai do retrato e acende uma rede de pontos (medicina intensiva e inteligência artificial na mesma imagem). Tudo em `canvas`, no script do fim da página. Com "reduzir movimento" ligado no aparelho, fica um quadro parado.
+- Abertura: o nome e a atividade em letras grandes. Um traçado de ECG corre na base e, a cada batimento, uma onda sai do símbolo da página e acende uma rede de pontos (medicina intensiva e inteligência artificial na mesma cena). Tudo em `canvas`, no script do fim da página. Com "reduzir movimento" ligado no aparelho, fica um quadro parado.
 - Claro e escuro seguem o aparelho (`prefers-color-scheme`). Não há botão de tema.
 
 ## Editar textos

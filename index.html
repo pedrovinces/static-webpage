@@ -72,14 +72,15 @@ p { margin: 0; }
 .idioma:hover { border-color: var(--agua); background: rgba(126, 232, 207, 0.1); }
 @media (max-width: 560px) { .topo .wrap { gap: 0.9rem; } .marca span { display: none; } .topo nav { gap: 1rem; font-size: 0.9rem; } }
 
-/* Abertura: o pulso sai do retrato e atravessa a rede */
+/* Abertura: o nome e a atividade em destaque; o pulso sai de um símbolo e atravessa a rede */
 .abre { position: relative; isolation: isolate; overflow: hidden; color: #fff; background: radial-gradient(52rem 34rem at 76% 42%, #143a50 0%, rgba(20, 58, 80, 0) 68%), var(--noite); }
 #rede { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
-.abre-grade { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr); align-items: center; gap: 2rem; min-height: min(76vh, 700px); padding-block: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.5rem); }
-.antes { font-size: 0.98rem; font-weight: 500; color: var(--agua); }
-.abre h1 { font-size: clamp(2.6rem, 1.5rem + 4vw, 4rem); font-weight: 700; line-height: 1.04; margin-top: 0.9rem; }
-.frase { margin-top: 1.1rem; font: 600 clamp(1.25rem, 1.05rem + 0.9vw, 1.7rem)/1.25 var(--f-titulo); letter-spacing: -0.015em; word-spacing: 0.06em; }
-.apoio { margin-top: 1rem; max-width: 33rem; color: #b9c8d1; }
+.abre-grade { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr); align-items: center; gap: 2rem; min-height: min(76vh, 700px); padding-block: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 3vw, 2.5rem); }
+.abre h1 { font-size: clamp(2.5rem, 1.5rem + 4.2vw, 4.4rem); font-weight: 700; line-height: 1.04; }
+.oficio { margin-top: 1.1rem; font: 600 clamp(1.3rem, 0.9rem + 1.3vw, 1.85rem)/1.22 var(--f-titulo); letter-spacing: -0.018em; word-spacing: 0.06em; }
+.oficio span { display: block; text-wrap: balance; }
+.oficio span:first-child { color: var(--agua); }
+.frase { margin-top: 1.25rem; max-width: 33rem; color: #b9c8d1; font-size: 1.15rem; }
 .botoes { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
 .botao { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 48px; padding: 0.7rem 1.35rem; border-radius: 999px; border: 1px solid transparent; text-decoration: none; font: 600 1rem/1.2 var(--f-texto); transition: transform .25s cubic-bezier(.2, .8, .2, 1), background .2s, border-color .2s, color .2s; }
 .botao .i { width: 1.1rem; height: 1.1rem; stroke-width: 2; }
@@ -88,9 +89,10 @@ p { margin: 0; }
 .botao.cheio:hover { background: #a3f1df; }
 .botao.vazado { border-color: rgba(255, 255, 255, 0.35); color: #fff; }
 .botao.vazado:hover { border-color: #fff; }
-.retrato { margin: 0; justify-self: center; position: relative; width: clamp(11rem, 24vw, 19rem); aspect-ratio: 1; --b: 0; }
-.retrato img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; border-radius: 50%; background: #fff; box-shadow: 0 0 0 4px var(--noite), 0 0 0 6px var(--agua), 0 30px 60px -20px rgba(0, 0, 0, 0.6); }
-.retrato::after { content: ""; position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--agua); opacity: calc(var(--b) * 0.7); transform: scale(calc(1.02 + (1 - var(--b)) * 0.16)); pointer-events: none; }
+.cena { justify-self: center; align-self: center; display: grid; place-items: center; }
+.nucleo { position: relative; width: clamp(4.5rem, 6.5vw, 6rem); aspect-ratio: 1; --b: 0; }
+.nucleo svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.45)); }
+.nucleo::after { content: ""; position: absolute; inset: -4px; border-radius: 30%; border: 2px solid var(--agua); opacity: calc(var(--b) * 0.75); transform: scale(calc(1.02 + (1 - var(--b)) * 0.28)); pointer-events: none; }
 #pulso { display: block; width: 100%; height: 64px; }
 .fichas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding-block: 0.4rem 1.9rem; }
 .fichas div { padding: 0.35rem 1.25rem; border-left: 1px solid rgba(255, 255, 255, 0.14); }
@@ -98,10 +100,11 @@ p { margin: 0; }
 .fichas dt { font-size: 0.85rem; color: #9fb4bf; }
 .fichas dd { margin: 0.15rem 0 0; font: 600 1.05rem/1.3 var(--f-titulo); font-variant-numeric: tabular-nums; word-spacing: 0.08em; }
 @media (max-width: 860px) {
-  .abre { background: radial-gradient(30rem 24rem at 50% 9.5rem, #143a50 0%, rgba(20, 58, 80, 0) 70%), var(--noite); }
-  .abre-grade { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 1.6rem; text-align: center; padding-top: 2.4rem; }
-  .retrato { order: -1; width: 10.5rem; }
-  .apoio { margin-inline: auto; }
+  .abre { background: radial-gradient(30rem 20rem at 50% 6rem, #143a50 0%, rgba(20, 58, 80, 0) 70%), var(--noite); }
+  .abre-grade { grid-template-columns: minmax(0, 1fr); min-height: 0; gap: 1.4rem; text-align: center; padding-top: 1.25rem; }
+  .cena { order: -1; height: 7.75rem; }
+  .nucleo { width: 3.75rem; }
+  .frase { margin-inline: auto; }
   .botoes { justify-content: center; }
   .fichas { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
   .fichas div:nth-child(3) { padding-left: 0; border-left: 0; }
@@ -170,7 +173,9 @@ p { margin: 0; }
 /* Rodapé */
 footer { background: var(--noite); color: #9fb4bf; font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.08); }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: end; padding-block: 2.25rem; padding-bottom: max(2.25rem, env(safe-area-inset-bottom, 0px)); }
-.legal { display: grid; gap: 0.25rem; }
+.legal { display: flex; align-items: center; gap: 1rem; }
+.legal div { display: grid; gap: 0.25rem; }
+.rosto { width: 3.5rem; height: 3.5rem; flex: none; border-radius: 50%; object-fit: cover; object-position: 50% 8%; background: #fff; }
 .legal strong { color: #fff; font: 600 1rem/1.4 var(--f-titulo); word-spacing: 0.08em; }
 .redes { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; }
 .redes a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: none; font-weight: 500; transition: color .2s; }
@@ -231,18 +236,19 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
     <canvas id="rede" aria-hidden="true"></canvas>
     <div class="wrap abre-grade">
       <div id="texto">
-        <p class="antes" data-i18n="abre.antes">Médico intensivista · Tecnologia e inteligência artificial em saúde</p>
         <h1>Dr. Pedro Vinces</h1>
+        <p class="oficio"><span data-i18n="abre.a1">Médico intensivista</span> <span data-i18n="abre.a2">Tecnologia e inteligência artificial em saúde</span></p>
         <p class="frase" data-i18n="abre.frase">Cuidado intensivo, em todas as linguagens.</p>
-        <p class="apoio" data-i18n="abre.apoio">Coordeno UTIs de adulto e desenvolvo os sistemas que a equipe usa no plantão: gestão, treinamento e segurança do paciente.</p>
         <div class="botoes">
           <a class="botao cheio" href="#solucoes"><span data-i18n="ir.sol">Ver as soluções</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></a>
           <a class="botao vazado" href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener"><span data-i18n="ir.li">Conversar pelo LinkedIn</span><svg class="i" aria-hidden="true"><use href="#i-fora"/></svg></a>
         </div>
       </div>
-      <figure class="retrato" id="retrato">
-        <img id="foto" src="assets/pedro.webp" alt="Retrato de Pedro Vinces" width="500" height="595">
-      </figure>
+      <div class="cena" aria-hidden="true">
+        <div class="nucleo" id="nucleo">
+          <svg viewBox="0 0 40 40"><rect x="0.75" y="0.75" width="38.5" height="38.5" rx="11" fill="#16303f" stroke="#7ee8cf" stroke-opacity="0.55" stroke-width="1"/><path d="M6 21h6l3-9 5 17 3-8h5" fill="none" stroke="#7ee8cf" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="31.5" cy="21" r="3" fill="#7ee8cf"/></svg>
+        </div>
+      </div>
     </div>
     <canvas id="pulso" aria-hidden="true"></canvas>
     <div class="wrap">
@@ -351,9 +357,12 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
 <footer>
   <div class="wrap">
     <div class="legal">
-      <strong>Dr. Pedro Vinces · <span data-i18n="ro.esp">Medicina Intensiva</span></strong>
-      <span>CRM/RJ 94456-4 · RQE 54901</span>
-      <span data-i18n="ro.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
+      <img class="rosto" src="assets/pedro.webp" alt="Retrato de Pedro Vinces" width="500" height="595" loading="lazy">
+      <div>
+        <strong>Dr. Pedro Vinces · <span data-i18n="ro.esp">Medicina Intensiva</span></strong>
+        <span>CRM/RJ 94456-4 · RQE 54901</span>
+        <span data-i18n="ro.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
+      </div>
     </div>
     <div class="redes">
       <a href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener">LinkedIn</a>
@@ -376,9 +385,8 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
   /* Idioma: o português está no HTML; o inglês, aqui (mesmas chaves dos atributos data-i18n). */
   var EN = {
     "nav.atua": "Work", "nav.sol": "Solutions", "nav.cons": "Consulting",
-    "abre.antes": "Critical care physician · Technology and artificial intelligence in healthcare",
+    "abre.a1": "Critical care physician", "abre.a2": "Technology and artificial intelligence in healthcare",
     "abre.frase": "Intensive care, in every language.",
-    "abre.apoio": "I lead adult ICUs and develop the systems the team uses on shift: management, training and patient safety.",
     "ir.sol": "See the solutions", "ir.li": "Talk on LinkedIn",
     "f.titulo": "Board certification", "f.grad": "Medical degree", "f.uff": "MD · UFF",
     "at.rot": "Work", "at.t": "From the bedside to the code.",
@@ -415,13 +423,13 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
     "ro.cfm": "Informational content, in accordance with Federal Council of Medicine Resolution 2,336/2023."
   };
   var ALT = {
-    pt: ["Retrato de Pedro Vinces", "Logo do CTI Manager", "Logo do CapacitaHub", "Logo do Vigillant"],
-    en: ["Portrait of Pedro Vinces", "CTI Manager logo", "CapacitaHub logo", "Vigillant logo"]
+    pt: ["Logo do CTI Manager", "Logo do CapacitaHub", "Logo do Vigillant", "Retrato de Pedro Vinces"],
+    en: ["CTI Manager logo", "CapacitaHub logo", "Vigillant logo", "Portrait of Pedro Vinces"]
   };
   var PT = {};
   var marcados = document.querySelectorAll("[data-i18n]");
   marcados.forEach(function (el) { PT[el.getAttribute("data-i18n")] = el.innerHTML; });
-  var imagens = document.querySelectorAll("main img");
+  var imagens = document.querySelectorAll("main img, footer img");
   var botaoIdioma = document.getElementById("idioma");
   var idioma = "pt";
   function trocarIdioma(l) {
@@ -449,10 +457,10 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
     partes.forEach(function (el) { olho.observe(el); });
   }
 
-  /* Abertura: um traçado de ECG corre na base; a cada batimento, uma onda sai do retrato e acende
+  /* Abertura: um traçado de ECG corre na base; a cada batimento, uma onda sai do símbolo e acende
      os pontos e as ligações de uma rede, como um sinal que passa de neurônio em neurônio. */
   var abre = document.getElementById("abre");
-  var retrato = document.getElementById("retrato");
+  var nucleo = document.getElementById("nucleo");
   var texto = document.getElementById("texto");
   var rede = document.getElementById("rede"), rx = rede.getContext("2d");
   var pulso = document.getElementById("pulso"), px = pulso.getContext("2d");
@@ -470,13 +478,13 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
   }
 
   montar = function () {
-    var a = abre.getBoundingClientRect(), f = retrato.getBoundingClientRect();
+    var a = abre.getBoundingClientRect(), f = nucleo.getBoundingClientRect();
     dpr = Math.min(window.devicePixelRatio || 1, 2);
     W = Math.round(a.width); H = Math.round(a.height);
     rede.width = W * dpr; rede.height = H * dpr; rx.setTransform(dpr, 0, 0, dpr, 0, 0);
     PW = pulso.clientWidth; PH = pulso.clientHeight;
     pulso.width = PW * dpr; pulso.height = PH * dpr; px.setTransform(dpr, 0, 0, dpr, 0, 0);
-    centro.x = f.left - a.left + f.width / 2; centro.y = f.top - a.top + f.height / 2; centro.r = f.width / 2 + 10;
+    centro.x = f.left - a.left + f.width / 2; centro.y = f.top - a.top + f.height / 2; centro.r = f.width * 0.6 + 8;
     /* a rede não passa por cima do texto: mede onde as letras estão de verdade */
     var cx = { l: 1e9, t: 1e9, r: -1e9, b: -1e9 }, faixaY = pulso.getBoundingClientRect().top - a.top;
     Array.prototype.forEach.call(texto.children, function (el) {
@@ -510,7 +518,7 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
       }
     }
     nos.slice().sort(function (p, q) { return p.d - q.d; }).slice(0, estreito ? 7 : 9).forEach(function (n) {
-      var k = centro.r / n.d;                 /* raios: da borda do retrato aos pontos mais próximos */
+      var k = centro.r / n.d;                 /* raios: da borda do símbolo aos pontos mais próximos */
       fios.push({ a: { x: centro.x + (n.x - centro.x) * k, y: centro.y + (n.y - centro.y) * k }, b: n, d: (centro.r + n.d) / 2, f: 1 });
     });
 
@@ -580,7 +588,7 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
     var andar = dt * VEL + resto, inteiro = Math.floor(andar); resto = andar - inteiro;
     riscar(inteiro);
     for (var k = ondas.length - 1; k >= 0; k--) { ondas[k].r += dt * 0.4; if (ondas[k].r > alcance + 60) ondas.splice(k, 1); }
-    if (bate > 0) { bate = Math.max(0, bate - dt / 520); retrato.style.setProperty("--b", bate.toFixed(3)); }
+    if (bate > 0) { bate = Math.max(0, bate - dt / 520); nucleo.style.setProperty("--b", bate.toFixed(3)); }
     desenhar();
     requestAnimationFrame(quadro);
   }
@@ -591,7 +599,6 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
   function comecar() { montar(); if (!parado) requestAnimationFrame(quadro); }
   if (guarda.ler("pv-lang") === "en") trocarIdioma("en");
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(comecar); else comecar();
-  document.getElementById("foto").addEventListener("load", function () { if (W) montar(); });
 
   if (!parado && "IntersectionObserver" in window) {
     new IntersectionObserver(function (es) { if (es[0].isIntersecting) acordar(); else ligado = false; }).observe(abre);
