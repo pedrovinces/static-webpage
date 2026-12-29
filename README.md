@@ -4,7 +4,6 @@ Página pessoal e profissional do Dr. Pedro Vinces (Medicina Intensiva, tecnolog
 
 Site estático num único `index.html` (CSS e JS embutidos), com os arquivos de apoio em `assets/`:
 
-- `assets/pedro.webp`: retrato. Aparece apenas no rodapé, pequeno (pedido do responsável: o destaque da página é o nome e a atividade, e não a foto).
 - `assets/logos/`: logos do CTI Manager, do CapacitaHub (cópias dos ícones oficiais de cada sistema) e do Vigillant.
 - `assets/fontes/`: Plus Jakarta Sans (títulos) e Inter (texto), servidas pelo próprio site. A página não faz pedido a nenhum outro endereço.
 
@@ -18,6 +17,7 @@ Site estático num único `index.html` (CSS e JS embutidos), com os arquivos de 
 
 - Português: direto no HTML.
 - Inglês: objeto `EN` no script ao final do `index.html` (mesmas chaves dos atributos `data-i18n`). Texto novo em português pede a chave nova no `EN`.
+- **Sem foto do responsável** (decisão dele, 29/12/2026: o destaque é o nome e a atividade). O retrato antigo está no histórico do Git (`assets/pedro.webp`, até o commit `f951550`).
 - Regras do conteúdo: nome, CRM e RQE sempre à vista; nota da Resolução CFM nº 2.336/2023 no rodapé; sem imagem de paciente, sem promessa de resultado e sem número de uso dos sistemas; sem e-mail na página.
 
 ## Publicação

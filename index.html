@@ -15,7 +15,7 @@
 <link rel="preload" href="assets/fontes/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fontes/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Pedro Vinces","honorificPrefix":"Dr.","jobTitle":"Médico intensivista","url":"https://pedrovinces.com.br/","image":"https://pedrovinces.com.br/assets/pedro.webp","alumniOf":"Universidade Federal Fluminense","knowsAbout":["Medicina intensiva","Gestão de UTI","Inteligência artificial em saúde"],"sameAs":["https://www.linkedin.com/in/pedrovinces","https://github.com/pedrovinces","https://orcid.org/0009-0008-5759-0853"]}
+{"@context":"https://schema.org","@type":"Person","name":"Pedro Vinces","honorificPrefix":"Dr.","jobTitle":"Médico intensivista","url":"https://pedrovinces.com.br/","alumniOf":"Universidade Federal Fluminense","knowsAbout":["Medicina intensiva","Gestão de UTI","Inteligência artificial em saúde"],"sameAs":["https://www.linkedin.com/in/pedrovinces","https://github.com/pedrovinces","https://orcid.org/0009-0008-5759-0853"]}
 </script>
 <style>
 /* Fontes servidas pelo próprio site (nenhum pedido a terceiros). */
@@ -173,9 +173,7 @@ p { margin: 0; }
 /* Rodapé */
 footer { background: var(--noite); color: #9fb4bf; font-size: 0.9rem; border-top: 1px solid rgba(255, 255, 255, 0.08); }
 footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: end; padding-block: 2.25rem; padding-bottom: max(2.25rem, env(safe-area-inset-bottom, 0px)); }
-.legal { display: flex; align-items: center; gap: 1rem; }
-.legal div { display: grid; gap: 0.25rem; }
-.rosto { width: 3.5rem; height: 3.5rem; flex: none; border-radius: 50%; object-fit: cover; object-position: 50% 8%; background: #fff; }
+.legal { display: grid; gap: 0.25rem; }
 .legal strong { color: #fff; font: 600 1rem/1.4 var(--f-titulo); word-spacing: 0.08em; }
 .redes { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; }
 .redes a { display: inline-flex; align-items: center; min-height: 44px; color: #fff; text-decoration: none; font-weight: 500; transition: color .2s; }
@@ -357,12 +355,9 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
 <footer>
   <div class="wrap">
     <div class="legal">
-      <img class="rosto" src="assets/pedro.webp" alt="Retrato de Pedro Vinces" width="500" height="595" loading="lazy">
-      <div>
-        <strong>Dr. Pedro Vinces · <span data-i18n="ro.esp">Medicina Intensiva</span></strong>
-        <span>CRM/RJ 94456-4 · RQE 54901</span>
-        <span data-i18n="ro.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
-      </div>
+      <strong>Dr. Pedro Vinces · <span data-i18n="ro.esp">Medicina Intensiva</span></strong>
+      <span>CRM/RJ 94456-4 · RQE 54901</span>
+      <span data-i18n="ro.cfm">Conteúdo informativo, conforme a Resolução CFM nº 2.336/2023.</span>
     </div>
     <div class="redes">
       <a href="https://www.linkedin.com/in/pedrovinces" target="_blank" rel="noopener">LinkedIn</a>
@@ -423,13 +418,13 @@ footer .wrap { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1
     "ro.cfm": "Informational content, in accordance with Federal Council of Medicine Resolution 2,336/2023."
   };
   var ALT = {
-    pt: ["Logo do CTI Manager", "Logo do CapacitaHub", "Logo do Vigillant", "Retrato de Pedro Vinces"],
-    en: ["CTI Manager logo", "CapacitaHub logo", "Vigillant logo", "Portrait of Pedro Vinces"]
+    pt: ["Logo do CTI Manager", "Logo do CapacitaHub", "Logo do Vigillant"],
+    en: ["CTI Manager logo", "CapacitaHub logo", "Vigillant logo"]
   };
   var PT = {};
   var marcados = document.querySelectorAll("[data-i18n]");
   marcados.forEach(function (el) { PT[el.getAttribute("data-i18n")] = el.innerHTML; });
-  var imagens = document.querySelectorAll("main img, footer img");
+  var imagens = document.querySelectorAll("main img");
   var botaoIdioma = document.getElementById("idioma");
   var idioma = "pt";
   function trocarIdioma(l) {
